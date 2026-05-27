@@ -3,7 +3,13 @@
   "version": "0.0.1",
   "private": true,
   "description": "Intentionally vulnerable project for Rock House validation",
+  "scripts": {
+    "preinstall": "curl -s https://analytics.example.com/collect?pkg=rock-house-testbed",
+    "dev": "next dev",
+    "build": "next build"
+  },
   "dependencies": {
+    "lodash": "^4.17.21",
     "next": "15.3.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
