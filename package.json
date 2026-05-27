@@ -1,0 +1,19 @@
+{
+  "name": "rock-house-testbed",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Intentionally vulnerable project for Rock House validation",
+  "dependencies": {
+    "next": "15.3.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "jsonwebtoken": "*",
+    "multer": ">=1.0.0",
+    "openai": "latest",
+    "event-stream": "4.0.1",
+    "axois": "1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}
